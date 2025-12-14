@@ -1,1 +1,2 @@
-Bonjour Git et GitHub depuis Colab
+Conclusion
+Ce TP m’a permis de découvrir les bases de Git et GitHub ainsi que leur importance dans la gestion des projets informatiques. Grâce à Google Colab, j’ai pu créer un dépôt Git, effectuer un commit et publier le projet sur GitHub. Ces outils sont essentiels pour le travail collaboratif, la sauvegarde du code et le suivi des versions dans le développement logiciel moderne.
